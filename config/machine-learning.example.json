@@ -1,0 +1,27 @@
+{
+  "machineLearning": {
+    "enabled": true,
+    "clip": {
+      "enabled": true,
+      "modelName": "ViT-B-16-SigLIP__webli"
+    },
+    "duplicateDetection": {
+      "enabled": true,
+      "maxDistance": 0.01
+    },
+    "facialRecognition": {
+      "enabled": true,
+      "modelName": "buffalo_l",
+      "minScore": 0.7,
+      "maxDistance": 0.5,
+      "minFaces": 3
+    },
+    "ocr": {
+      "enabled": true,
+      "modelName": "PP-OCRv5_mobile",
+      "maxResolution": 736,
+      "minDetectionScore": 0.5,
+      "minRecognitionScore": 0.8
+    }
+  }
+}
